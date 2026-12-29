@@ -1,0 +1,30 @@
+name: Guide correction or editor issue
+description: Report a public documentation error, broken link, or editor issue.
+title: "[Lumoara] "
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Affected page
+      placeholder: https://lumoara.com/
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: Expected and actual result
+      description: Include steps, browser and device where relevant. Use sample content and omit private details.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source or additional context
+      description: Include a source for factual corrections. Use the website contact email for account or payment issues.
+  - type: input
+    id: date
+    attributes:
+      label: Date checked
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true

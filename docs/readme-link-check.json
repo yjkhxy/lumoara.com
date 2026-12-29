@@ -1,0 +1,157 @@
+{
+  "site": "https://lumoara.com",
+  "checkedAt": "2026-12-29T00:54:54.791Z",
+  "links": [
+    {
+      "url": "https://lumoara.com/",
+      "status": 200,
+      "finalUrl": "https://lumoara.com/",
+      "canonical": "https://lumoara.com/",
+      "metaRobots": null,
+      "xRobotsTag": null,
+      "inSitemap": true,
+      "title": "Vision Board Maker – Free Online Vision Board Creator",
+      "heading": "Vision Board Maker",
+      "contentVerified": true
+    },
+    {
+      "url": "https://lumoara.com/vision-board-templates",
+      "status": 200,
+      "finalUrl": "https://lumoara.com/vision-board-templates",
+      "canonical": "https://lumoara.com/vision-board-templates",
+      "metaRobots": null,
+      "xRobotsTag": null,
+      "inSitemap": true,
+      "title": "Free Vision Board Templates for Phone, Desktop & Print",
+      "heading": "Free vision board templates that fit your screen and wall",
+      "contentVerified": true
+    },
+    {
+      "url": "https://lumoara.com/vision-board-examples",
+      "status": 200,
+      "finalUrl": "https://lumoara.com/vision-board-examples",
+      "canonical": "https://lumoara.com/vision-board-examples",
+      "metaRobots": null,
+      "xRobotsTag": null,
+      "inSitemap": true,
+      "title": "26 Vision Board Examples You Can Edit Online for Free",
+      "heading": "26 vision board examples you can edit",
+      "contentVerified": true
+    },
+    {
+      "url": "https://lumoara.com/vision-board-ideas",
+      "status": 200,
+      "finalUrl": "https://lumoara.com/vision-board-ideas",
+      "canonical": "https://lumoara.com/vision-board-ideas",
+      "metaRobots": null,
+      "xRobotsTag": null,
+      "inSitemap": true,
+      "title": "100 Vision Board Ideas for Love, Work, Health & More",
+      "heading": "100 vision board ideas for your everyday life",
+      "contentVerified": true
+    },
+    {
+      "url": "https://lumoara.com/how-to-make-a-vision-board",
+      "status": 200,
+      "finalUrl": "https://lumoara.com/how-to-make-a-vision-board",
+      "canonical": "https://lumoara.com/how-to-make-a-vision-board",
+      "metaRobots": null,
+      "xRobotsTag": null,
+      "inSitemap": true,
+      "title": "How to Make a Vision Board Online in 5 Simple Steps",
+      "heading": "How to make a vision board in five steps",
+      "contentVerified": true
+    },
+    {
+      "url": "https://lumoara.com/vision-board-2027",
+      "status": 200,
+      "finalUrl": "https://lumoara.com/vision-board-2027",
+      "canonical": "https://lumoara.com/vision-board-2027",
+      "metaRobots": null,
+      "xRobotsTag": null,
+      "inSitemap": true,
+      "title": "Vision Board 2027 – New Year Goals, Ideas and Layouts",
+      "heading": "Vision Board 2027",
+      "contentVerified": true
+    },
+    {
+      "url": "https://lumoara.com/pricing",
+      "status": 200,
+      "finalUrl": "https://lumoara.com/pricing",
+      "canonical": "https://lumoara.com/pricing",
+      "metaRobots": null,
+      "xRobotsTag": null,
+      "inSitemap": true,
+      "title": "Lumoara Pricing – One-Time HD Board Downloads and PDF",
+      "heading": "Lumoara pricing",
+      "contentVerified": true
+    },
+    {
+      "url": "https://lumoara.com/privacy",
+      "status": 200,
+      "finalUrl": "https://lumoara.com/privacy",
+      "canonical": "https://lumoara.com/privacy",
+      "metaRobots": null,
+      "xRobotsTag": null,
+      "inSitemap": true,
+      "title": "Lumoara Privacy Policy – Photos, Wishes and Payments",
+      "heading": "Lumoara privacy policy",
+      "contentVerified": true
+    },
+    {
+      "url": "https://lumoara.com/login",
+      "status": 200,
+      "finalUrl": "https://lumoara.com/login",
+      "canonical": "https://lumoara.com/login",
+      "metaRobots": null,
+      "xRobotsTag": null,
+      "inSitemap": true,
+      "title": "Lumoara Login – Recover Your Guest Download Credits",
+      "heading": "Lumoara login and guest recovery",
+      "contentVerified": true
+    },
+    {
+      "url": "https://lumoara.com/refund-policy",
+      "status": 200,
+      "finalUrl": "https://lumoara.com/refund-policy",
+      "canonical": "https://lumoara.com/refund-policy",
+      "metaRobots": null,
+      "xRobotsTag": null,
+      "inSitemap": true,
+      "title": "Lumoara Refund Policy for Digital Vision Board Orders",
+      "heading": "Lumoara refund policy",
+      "contentVerified": true
+    }
+  ],
+  "robotsTxt": {
+    "url": "https://lumoara.com/robots.txt",
+    "status": 200,
+    "body": "User-agent: *\nAllow: /\n\nSitemap: https://lumoara.com/sitemap.xml\n"
+  },
+  "sitemap": {
+    "url": "https://lumoara.com/sitemap.xml",
+    "status": 200,
+    "type": "urlset",
+    "urls": [
+      "https://lumoara.com/",
+      "https://lumoara.com/christmas-vision-board",
+      "https://lumoara.com/couples-vision-board",
+      "https://lumoara.com/how-to-make-a-vision-board",
+      "https://lumoara.com/login",
+      "https://lumoara.com/pricing",
+      "https://lumoara.com/privacy",
+      "https://lumoara.com/refund-policy",
+      "https://lumoara.com/terms",
+      "https://lumoara.com/vision-board-2027",
+      "https://lumoara.com/vision-board-examples",
+      "https://lumoara.com/vision-board-ideas",
+      "https://lumoara.com/vision-board-templates"
+    ],
+    "shards": []
+  },
+  "notes": [
+    "Null robots fields indicate no explicit directive observed.",
+    "Sitemap includes the login and guest recovery utility page. It currently has no explicit noindex directive.",
+    "Footer lists contact@lumoara.com. Email delivery and checkout were not tested."
+  ]
+}
